@@ -1,6 +1,6 @@
 import { DataTypes, Model, Optional } from "sequelize";
-import { sequelize } from "../../../config";
-import { IUserAttributes } from "../interfaces/user.interfaces";
+import { sequelize } from "../../config";
+import { IUserAttributes } from "./createUser/user.interfaces";
 
 interface UserCreationAttributes extends Optional<
     IUserAttributes,

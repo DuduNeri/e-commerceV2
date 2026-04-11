@@ -1,5 +1,5 @@
-import User from "../models/user.model";
-import { ICreateUser } from "../interfaces/user.interfaces";
+import User from "../user.model";
+import { ICreateUser } from "./user.interfaces";
 import bcrypt from "bcrypt";
 import { AppError } from "../../utils/appError";
 

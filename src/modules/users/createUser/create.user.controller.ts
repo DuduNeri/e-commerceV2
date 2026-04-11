@@ -1,6 +1,6 @@
-import { UserService } from "../services/user.service";
+import { UserService } from "./create.user.service";
 import { AppError } from "../../utils/appError";
-import { ICreateUser } from "../interfaces/user.interfaces";
+import { ICreateUser } from "./user.interfaces";
 
 export class UserController {
 

@@ -1,11 +1,11 @@
-import { UserController } from "../controllers/user.controller";
+import { UserController } from "./create.user.controller";
 import { Router, Request, Response } from "express";
 
-export const userRoute = Router()
+export const createUserRoute = Router()
 
 const controller = new UserController()
 
-userRoute.post("/create", async (req: Request, res: Response) => {
+createUserRoute.post("/create", async (req: Request, res: Response) => {
     try {
         const data = req.body
         const newUser = await controller.CreateUser(data)
